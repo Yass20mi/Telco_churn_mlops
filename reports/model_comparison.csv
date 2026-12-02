@@ -1,0 +1,5 @@
+model,fit_seconds,average_precision,precision,recall,f1,accuracy,tn,fp,fn,tp
+random_forest,0.812,0.6703,0.6608,0.5053,0.5727,0.7999,938,97,185,189
+logistic_regression,0.033,0.6475,0.6644,0.5294,0.5893,0.8041,935,100,176,198
+decision_tree,0.032,0.6033,0.6303,0.6016,0.6156,0.8006,903,132,149,225
+baseline_most_frequent,0.015,0.2654,0.0,0.0,0.0,0.7346,1035,0,374,0

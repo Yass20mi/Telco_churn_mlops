@@ -190,3 +190,10 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+# Artifacts et stockage locaux (TP02-TP04)
+models/*.joblib
+mlflow.db
+mlflow.db-*
+mlartifacts/
+mlruns/
+.ruff_cache/

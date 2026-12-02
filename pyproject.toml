@@ -17,6 +17,7 @@ classifiers = [
 ]
 dependencies = [
     "joblib>=1.6.0",
+    "mlflow>=3,<4",
     "pandas>=3.1.2",
     "pip",
     "pytest",
@@ -30,12 +31,22 @@ requires-python = "~=3.11.0"
 [tool.ruff]
 line-length = 99
 src = ["telco_churn"]
-include = ["pyproject.toml", "telco_churn/**/*.py"]
+include = ["pyproject.toml", "telco_churn/**/*.py", "scripts/**/*.py", "tests/**/*.py"]
 
 [tool.ruff.lint]
-extend-select = ["I"]  # Add import sorting
+select = ["E4", "E7", "E9", "F", "I"]  # erreurs, imports inutilisés, tri des imports
 
 [tool.ruff.lint.isort]
 known-first-party = ["telco_churn"]
 force-sort-within-sections = true
 
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pip-audit>=2.10.1",
+    "pre-commit>=4.7.0",
+    "pytest-cov>=7.1.0",
+]
